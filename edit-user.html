@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit User - Transport Dashboard</title>
+    <link rel="stylesheet" href="scss/main.css">
+</head>
+<body class="dashboard-layout">
+
+    <header class="main-header">
+        <h1 class="logo-title">Transport Dashboard</h1>
+        <nav class="main-nav">
+            <a href="users.html" class="nav-item active">Users</a>
+            <a href="routes.html" class="nav-item">Routes</a>
+            <a href="index.html" class="nav-item logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <section class="dialog-card">
+            <h2>Edit User: admin_user</h2>
+            
+            <form action="users.html" method="get">
+                <div class="form-group">
+                    <label for="edit-username">Username</label>
+                    <input type="text" id="edit-username" name="username" class="form-control" value="admin_user" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-role">Role</label>
+                    <select id="edit-role" name="role" class="form-control">
+                        <option value="regular">Regular</option>
+                        <option value="admin" selected>Admin</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-password">New Password (leave blank to keep current)</label>
+                    <input type="password" id="edit-password" name="password" class="form-control">
+                </div>
+
+                <div class="dialog-actions">
+                    <a href="users.html" class="cancel-btn">Cancel</a>
+                    <button type="submit" class="ok-btn">Save Changes</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Lab 1 Layout &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

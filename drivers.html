@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drivers - Transport Dashboard</title>
+    <link rel="stylesheet" href="scss/main.css">
+</head>
+<body class="dashboard-layout">
+
+    <header class="main-header">
+        <h1 class="logo-title">Transport Dashboard</h1>
+        <nav class="main-nav">
+            <a href="users.html" class="nav-item">Users</a>
+            <a href="routes.html" class="nav-item">Routes</a>
+            <a href="drivers.html" class="nav-item active">Drivers</a>
+            <a href="index.html" class="nav-item logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <section class="users-listing">
+            <div class="section-header">
+                <h2>Drivers Directory</h2>
+                <button class="create-btn">Register Driver</button>
+            </div>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Full Name</th>
+                        <th>License Category</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>John Smith</td>
+                        <td>D, DE</td>
+                        <td>On Route</td>
+                        <td>
+                            <a href="driver-info.html" class="action-link">View</a>
+                            <a href="#" class="action-link danger">Dismiss</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Taras Shevchenko</td>
+                        <td>C, D</td>
+                        <td>Available</td>
+                        <td>
+                            <a href="driver-info.html" class="action-link">View</a>
+                            <a href="#" class="action-link danger">Dismiss</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Lab 1 Layout &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

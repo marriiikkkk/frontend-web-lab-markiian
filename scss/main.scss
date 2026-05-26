@@ -187,3 +187,107 @@ body {
     padding: 15px;
   }
 }
+
+
+
+
+
+/* --- DIALOG & FORMS --- */
+
+.dialog-card {
+  @extend %card-shadow;
+  background-color: $color-white;
+  padding: 30px;
+  max-width: 500px;
+  margin: 0 auto;
+  border-radius: 8px;
+
+  h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid $color-border;
+    padding-bottom: 10px;
+  }
+}
+
+.form-control {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid $color-border;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: $font-main;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px; // Відстань між кнопками
+  margin-top: 25px;
+
+  .cancel-btn {
+    text-decoration: none;
+    padding: 10px 15px;
+    color: $color-text;
+    border: 1px solid $color-border;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: #f0f0f0;
+    }
+  }
+
+  .ok-btn {
+    @include button-styles;
+  }
+}
+
+
+/* --- ERRORS & NOTIFICATIONS --- */
+
+.notification {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  border-left: 5px solid transparent;
+
+  &.error-notification {
+    background-color: #f8d7da;
+    color: #842029;
+    border-left-color: $color-danger;
+  }
+}
+
+.form-group.has-error {
+  .input-error {
+    border-color: $color-danger;
+    background-color: #fff8f8;
+  }
+
+  .validation-message {
+    display: block;
+    color: $color-danger;
+    font-size: 12px;
+    margin-top: 5px;
+  }
+}
+
+
+/* --- USER INFO LIST --- */
+.info-list {
+  margin: 0;
+  padding: 0;
+
+  dt {
+    font-weight: bold;
+    color: $color-primary;
+    margin-top: 15px;
+  }
+
+  dd {
+    margin: 5px 0 0 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eeeeee;
+  }
+}

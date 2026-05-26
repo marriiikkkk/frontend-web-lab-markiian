@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create User - Transport Dashboard</title>
+    <link rel="stylesheet" href="scss/main.css">
+</head>
+<body class="dashboard-layout">
+
+    <header class="main-header">
+        <h1 class="logo-title">Transport Dashboard</h1>
+        <nav class="main-nav">
+            <a href="users.html" class="nav-item active">Users</a>
+            <a href="routes.html" class="nav-item">Routes</a>
+            <a href="index.html" class="nav-item logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <div class="notification error-notification">
+            <strong>Error:</strong> Failed to create user. Please check the fields below.
+        </div>
+
+        <section class="dialog-card">
+            <h2>Create New User</h2>
+            
+            <form action="users.html" method="get">
+                <div class="form-group">
+                    <label for="new-username">Username</label>
+                    <input type="text" id="new-username" name="username" required>
+                </div>
+
+                <div class="form-group has-error">
+                    <label for="new-password">Password</label>
+                    <input type="password" id="new-password" name="password" class="input-error" required>
+                    <span class="validation-message">Password must be at least 8 characters long.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="user-role">Role</label>
+                    <select id="user-role" name="role" class="form-control">
+                        <option value="regular">Regular</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+
+                <div class="dialog-actions">
+                    <a href="users.html" class="cancel-btn">Cancel</a>
+                    <button type="submit" class="ok-btn">Ok</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Lab 1 Layout &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

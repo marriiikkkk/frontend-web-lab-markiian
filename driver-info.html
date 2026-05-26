@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driver Info - Transport Dashboard</title>
+    <link rel="stylesheet" href="scss/main.css">
+</head>
+<body class="dashboard-layout">
+
+    <header class="main-header">
+        <h1 class="logo-title">Transport Dashboard</h1>
+        <nav class="main-nav">
+            <a href="users.html" class="nav-item">Users</a>
+            <a href="routes.html" class="nav-item">Routes</a>
+            <a href="drivers.html" class="nav-item active">Drivers</a>
+            <a href="index.html" class="nav-item logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <section class="dialog-card">
+            <h2>Driver: John Smith</h2>
+            
+            <dl class="info-list">
+                <dt>Full Name</dt>
+                <dd>John Smith</dd>
+
+                <dt>License Category</dt>
+                <dd>D, DE</dd>
+
+                <dt>Experience</dt>
+                <dd>8 Years</dd>
+
+                <dt>Current Assigned Route</dt>
+                <dd>#45A (Central Station - North Airport)</dd>
+
+                <dt>Medical Check Expiry</dt>
+                <dd>2026-11-15</dd>
+            </dl>
+
+            <div class="dialog-actions">
+                <a href="drivers.html" class="cancel-btn">Back to List</a>
+                <a href="#" class="ok-btn" style="text-decoration:none;">Assign Route</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Lab 1 Layout &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
