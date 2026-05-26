@@ -40,7 +40,7 @@ body {
 
 
 
-  
+
   .login-title {
     text-align: center;
     margin-bottom: 20px;
@@ -67,5 +67,123 @@ body {
     border: 1px solid $color-border;
     border-radius: 4px;
     box-sizing: border-box;
+  }
+}
+
+
+%card-shadow {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-layout {
+  display: block; 
+  background-color: $color-background;
+}
+
+.main-header {
+  @extend %card-shadow;
+  background-color: $color-primary;
+  color: $color-white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .logo-title {
+    margin: 0;
+    font-size: 24px;
+  }
+}
+
+.main-nav {
+  .nav-item {
+    color: $color-white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  .logout-link {
+    color: #ffcccc; 
+  }
+}
+
+.content-area {
+  padding: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+
+  .create-btn {
+    @include button-styles;
+  }
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: $color-white;
+  @extend %card-shadow;
+
+  th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid $color-border;
+  }
+
+  th {
+    background-color: #e9ecef;
+  }
+
+  .action-link {
+    color: $color-primary;
+    text-decoration: none;
+    margin-right: 10px;
+
+    &.danger {
+      color: $color-danger;
+    }
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.main-footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 1px solid $color-border;
+}
+
+
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main-nav {
+    margin-top: 15px;
+    
+    .nav-item {
+      margin: 0 10px;
+    }
+  }
+
+  .content-area {
+    padding: 15px;
   }
 }

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Listing</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="dashboard-layout">
+
+    <header class="main-header">
+        <h1 class="logo-title">Transport Dashboard</h1>
+        <nav class="main-nav">
+            <a href="users.html" class="nav-item active">Users</a>
+            <a href="routes.html" class="nav-item">Routes</a>
+            <a href="index.html" class="nav-item logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <section class="users-listing">
+            <div class="section-header">
+                <h2>Users Listing</h2>
+                <button class="create-btn">Create User</button>
+            </div>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Username</th>
+                        <th>Role</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>admin_user</td>
+                        <td>Admin</td>
+                        <td>
+                            <a href="#" class="action-link">Edit</a>
+                            <a href="#" class="action-link danger">Delete</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>driver_john</td>
+                        <td>Regular</td>
+                        <td>
+                            <a href="#" class="action-link">Edit</a>
+                            <a href="#" class="action-link danger">Delete</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Lab 1 Layout &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
