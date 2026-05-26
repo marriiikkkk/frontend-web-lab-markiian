@@ -222,7 +222,7 @@ body {
 .dialog-actions {
   display: flex;
   justify-content: flex-end;
-  gap: 15px; // Відстань між кнопками
+  gap: 15px;
   margin-top: 25px;
 
   .cancel-btn {
@@ -240,6 +240,15 @@ body {
 
   .ok-btn {
     @include button-styles;
+  }
+
+  .danger-btn {
+    @include button-styles;
+    background-color: $color-danger;
+
+    &:hover {
+      background-color: #842029;
+    }
   }
 }
 
@@ -291,3 +300,5 @@ body {
     border-bottom: 1px solid #eeeeee;
   }
 }
+
+

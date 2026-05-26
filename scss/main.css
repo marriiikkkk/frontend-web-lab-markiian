@@ -221,6 +221,26 @@ body {
 .dialog-actions .ok-btn:hover {
   background-color: #1b4e82;
 }
+.dialog-actions .danger-btn {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #2264a7;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease;
+}
+.dialog-actions .danger-btn:hover {
+  background-color: #1b4e82;
+}
+.dialog-actions .danger-btn {
+  background-color: #b3261e;
+}
+.dialog-actions .danger-btn:hover {
+  background-color: #842029;
+}
 
 /* --- ERRORS & NOTIFICATIONS --- */
 .notification {

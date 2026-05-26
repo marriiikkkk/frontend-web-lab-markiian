@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete User - Transport Dashboard</title>
+    <link rel="stylesheet" href="scss/main.css">
+</head>
+<body class="dashboard-layout">
+
+    <header class="main-header">
+        <h1 class="logo-title">Transport Dashboard</h1>
+        <nav class="main-nav">
+            <a href="users.html" class="nav-item active">Users</a>
+            <a href="routes.html" class="nav-item">Routes</a>
+            <a href="drivers.html" class="nav-item">Drivers</a>
+            <a href="index.html" class="nav-item logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <section class="dialog-card">
+            <h2 style="color: #b3261e; border-bottom-color: #f8d7da;">Delete User</h2>
+            
+            <p>Are you absolutely sure you want to delete the user <strong>admin_user</strong>? This action cannot be undone.</p>
+
+            <form action="users.html" method="get">
+                <div class="dialog-actions">
+                    <a href="users.html" class="cancel-btn">Cancel</a>
+                    <button type="submit" class="danger-btn">Yes, Delete</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Lab 1 Layout &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
